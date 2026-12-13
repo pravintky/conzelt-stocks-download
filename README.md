@@ -1,0 +1,116 @@
+# Stocks — setup guide
+
+Stocks is a Windows app for following Indian shares and mutual funds: your portfolio with live prices and
+net P&L after broker charges, SIPs, IPOs, research and alerts. **Each person installs it on their own laptop
+and has their own portfolio there.** Nobody else can see it.
+
+*Designed & developed by R. Pravin · Property of CONZELT GROUP*
+
+---
+
+## 1. Install
+
+**You need:** Windows 10 or 11, an internet connection, and about 1 GB of free space. No admin rights are needed.
+
+1. Download **Stocks-Setup.exe** from the newest release on this page (**Releases**, on the right).
+2. Run it. Windows may say *"Windows protected your PC"* because the file isn't code-signed: click
+   **More info**, then **Run anyway**.
+3. Open **Stocks** from the desktop or the Start menu. The first start takes about a minute while the app
+   downloads the list of NSE and BSE shares.
+
+## 2. First start: "Set up this app"
+
+Home shows a **Set up this app** card:
+
+- **Your name**, shown in the sidebar and on your backups. Saving it also gives you a **person ID**
+  (like `3F9K-2M7Q`), which tells your backups apart from anyone else's, even someone with the same name.
+  You can see it under **Settings → Profile & PIN**.
+- **Your usual broker** is picked first when you add a share, and each share can still have its own broker.
+  It is locked: click 🔒, pick, then **Yes, change**.
+
+Then, under **Portfolio → Broker charges**, set your **demat account-opened date**, so yearly account charges
+are counted from the right day.
+
+## 3. PIN (optional)
+
+Go to **Settings → Profile & PIN → Set PIN** (4–6 digits). The app then asks for it each time it opens.
+**🔒 Lock** in the sidebar locks it at once.
+
+- When you set a PIN, a **recovery code** is shown once. **Write it down.**
+- **Forgot the PIN?** On the lock screen, open **Forgot your PIN?**, type the recovery code and choose a new PIN.
+- **Lost the code too?** Close the app, delete the file `app_lock.json` in `%APPDATA%\Stocks`, and open the
+  app again. It opens without a PIN and with all your data; set a new PIN.
+- The PIN keeps others out of the app window, but it doesn't encrypt your files. Your Windows login protects
+  those, so use a Windows password and turn on **Device encryption** (Windows Settings → Privacy & security).
+
+## 4. Your contract notes by email (optional)
+
+Under **Settings → Email & imports**, save **your own** mailbox. For Gmail, use an **app password**:
+Google Account → Security → 2-Step Verification → App passwords. New contract notes are then added by
+themselves.
+
+- Save your **PAN** there too: brokers lock contract notes with it. It stays encrypted on your laptop.
+- **To change the mailbox or app password:** use **Change the mailbox or app password**.
+  **Remove the mailbox** stops it. SIP reminder emails go to the same mailbox.
+- You can also upload broker files on **Portfolio → 📥 Import contract notes and broker reports**.
+
+## 5. Your own cloud backup (strongly advised)
+
+Without a backup, a lost or formatted laptop means your portfolio is gone. Each person uses **their own**
+Amazon Web Services (AWS) account; it costs a few rupees a month.
+
+1. In the **AWS console**, go to **S3 → Create bucket**. Choose region *Asia Pacific (Mumbai) ap-south-1*, keep
+   **Block all public access** on, and turn **Bucket versioning** on.
+2. Go to **IAM → Users → Create user** (for example `stocks-backup`, with no console access). Add this inline
+   policy, putting your bucket's name in place of `YOUR-BUCKET`:
+   ```json
+   {"Version": "2012-10-17", "Statement": [
+     {"Effect": "Allow", "Action": "s3:ListBucket", "Resource": "arn:aws:s3:::YOUR-BUCKET",
+      "Condition": {"StringLike": {"s3:prefix": ["stocks/*"]}}},
+     {"Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject"],
+      "Resource": "arn:aws:s3:::YOUR-BUCKET/stocks/*"}]}
+   ```
+3. Open the user → **Security credentials → Create access key** → *Application running outside AWS*.
+4. In the app, go to **Settings → Backup & restore** and enter the two key values, the bucket name and the
+   folder `stocks`, then click **Connect**.
+
+From then on, the app backs up whenever your data changes, and every day at 9 PM even when it's closed.
+The backup holds your portfolio, sales, SIPs, settings, saved research and the broker files you uploaded.
+It doesn't hold your keys, passwords, PAN or PIN.
+
+- **To change the key:** create a new access key in IAM, then go to **Backup & restore → Change bucket or
+  key → Use a new access key**. Then deactivate the old key in IAM.
+
+## 6. Research engine key (optional)
+
+Research reports and the deep review of picks need a research engine key, and they cost a little per run,
+within the budget you set. **Ask R. Pravin how to get a key.** Everything else in the app works without one.
+
+- Enter it under **Settings → Backup & restore → Research engine keys**.
+- **To change it,** type the new key there; it replaces the old one. **Remove** takes it off the laptop.
+  The key is never backed up.
+
+## 7. Updates
+
+When a new version is out, the sidebar shows **🆕 Version … is available**. Click **Install update**, then
+**Yes**. The app backs up to your cloud (if connected), downloads and checks the new version, closes,
+installs, and opens again in about 3 minutes. Your data stays.
+
+## 8. Laptop lost or formatted
+
+**On the new laptop:**
+
+1. Install the app (step 1).
+2. In AWS, create a **new access key** for your backup user (step 5.3).
+3. Go to **Backup & restore**, connect with that key, pick the newest backup, and click **Yes, restore**.
+4. Enter your mailbox app password, PAN, research engine key and PIN again; they are never backed up.
+
+**If the laptop was lost or stolen, also on the same day:**
+
+- deactivate the old AWS access key (IAM → your backup user → Security credentials);
+- delete the Gmail app password the app used;
+- replace the research engine key.
+
+---
+
+*Designed & developed by R. Pravin · Property of CONZELT GROUP · © 2026 · All rights reserved*
