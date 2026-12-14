@@ -1,8 +1,9 @@
-# Stocks — setup guide
+# Intelligent Investor — setup guide
 
-Stocks is a Windows app for following Indian shares and mutual funds: your portfolio with live prices and
+Intelligent Investor is a Windows app for following Indian shares and mutual funds: your portfolio with live prices and
 net P&L after broker charges, SIPs, IPOs, research and alerts. **Each person installs it on their own laptop
-and has their own portfolio there.** Nobody else can see it.
+and has their own portfolio there.** Nobody else can see it. (Until December 2026 the app was called
+**Stocks**; its data folder still has that name.)
 
 *Designed & developed by R. Pravin · Property of CONZELT GROUP*
 
@@ -12,10 +13,10 @@ and has their own portfolio there.** Nobody else can see it.
 
 **You need:** Windows 10 or 11, an internet connection, and about 1 GB of free space. No admin rights are needed.
 
-1. Download **Stocks-Setup.exe** from the newest release on this page (**Releases**, on the right).
+1. Download **Intelligent-Investor-Setup.exe** from the newest release on this page (**Releases**, on the right).
 2. Run it. Windows may say *"Windows protected your PC"* because the file isn't code-signed: click
    **More info**, then **Run anyway**.
-3. Open **Stocks** from the desktop or the Start menu. The first start takes about a minute while the app
+3. Open **Intelligent Investor** from the desktop or the Start menu. The first start takes about a minute while the app
    downloads the list of NSE and BSE shares.
 
 ## 2. First start: "Set up this app"
@@ -95,7 +96,8 @@ within the budget you set. **Ask R. Pravin how to get a key.** Everything else i
 When a new version is out, the sidebar shows **🆕 Version … is available**. Click **Install update**, then
 **Yes**. The app backs up to your cloud (if connected), downloads and checks the new version, closes,
 installs, and opens again by itself: about 5 minutes in all. While it installs, a small
-**Stocks is updating** window shows the progress; please don't open Stocks until it has opened by itself.
+**Intelligent Investor is updating** window shows the progress; please don't open the app until it has opened by
+itself.
 Your data stays.
 
 ## 8. Laptop lost or formatted
