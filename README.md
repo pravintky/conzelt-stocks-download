@@ -94,7 +94,9 @@ within the budget you set. **Ask R. Pravin how to get a key.** Everything else i
 
 When a new version is out, the sidebar shows **🆕 Version … is available**. Click **Install update**, then
 **Yes**. The app backs up to your cloud (if connected), downloads and checks the new version, closes,
-installs, and opens again in about 3 minutes. Your data stays.
+installs, and opens again by itself: about 5 minutes in all. While it installs, a small
+**Stocks is updating** window shows the progress; please don't open Stocks until it has opened by itself.
+Your data stays.
 
 ## 8. Laptop lost or formatted
 
