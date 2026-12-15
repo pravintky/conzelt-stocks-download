@@ -19,30 +19,57 @@ and has their own portfolio there.** Nobody else can see it. (Until December 202
 3. Open **Intelligent Investor** from the desktop or the Start menu. The first start takes about a minute while the app
    downloads the list of NSE and BSE shares.
 
-## 2. First start: "Set up this app"
+## 2. First start: create your login
 
-Home shows a **Set up this app** card:
+The app opens with **Create your login**. Nothing else opens until you have one.
 
-- **Your name**, shown in the sidebar and on your backups. Saving it also gives you a **person ID**
+- **Your name** is shown in the sidebar and on your backups. Saving it also gives you a **person ID**
   (like `3F9K-2M7Q`), which tells your backups apart from anyone else's, even someone with the same name.
-  You can see it under **Settings → Profile & PIN**.
+- **Your email and mobile number** are your login ID: you sign in with **either one**.
+  The email is where a code goes if you forget your password.
+- **A password** of 8 or more characters, with at least one letter and one digit.
+- A **recovery code** (like `ABCD-EFGH-JKLM`) is shown once. **Write it down** and keep it safe.
+
+**New laptop, or the old one was formatted?** Don't create a new login: click
+**Restore my data from my cloud backup first** on that screen (see section 8).
+
+Then Home shows a **Set up this app** card:
+
 - **Your usual broker** is picked first when you add a share, and each share can still have its own broker.
   It is locked: click 🔒, pick, then **Yes, change**.
+- Under **Portfolio → Broker charges**, set your **demat account-opened date**, so yearly account charges
+  are counted from the right day.
 
-Then, under **Portfolio → Broker charges**, set your **demat account-opened date**, so yearly account charges
-are counted from the right day.
+Click **Hide this card** when you're done.
 
-## 3. PIN (optional)
+## 3. Your login
 
-Go to **Settings → Profile & PIN → Set PIN** (4–6 digits). The app then asks for it each time it opens.
-**🔒 Lock** in the sidebar locks it at once.
+Each time the app opens, sign in with your **email or mobile number** and your **password**.
+**🔒 Sign out** in the sidebar signs out at once.
 
-- When you set a PIN, a **recovery code** is shown once. **Write it down.**
-- **Forgot the PIN?** On the lock screen, open **Forgot your PIN?**, type the recovery code and choose a new PIN.
-- **Lost the code too?** Close the app, delete the file `app_lock.json` in `%APPDATA%\Stocks`, and open the
-  app again. It opens without a PIN and with all your data; set a new PIN.
-- The PIN keeps others out of the app window, but it doesn't encrypt your files. Your Windows login protects
-  those, so use a Windows password and turn on **Device encryption** (Windows Settings → Privacy & security).
+Under **Settings → Profile & login** you can:
+
+- **change your login** (a new email or mobile number): type your password, then **Yes, change**;
+- **change your password**;
+- **make a new recovery code** (the old one stops working);
+- **confirm your email**: **Send me a test code** emails you a 6-digit code; type it back.
+
+**Forgot your password?** On the sign-in screen, open **Forgot your password or your login?**:
+
+- **Email me a code:** type your email or mobile number. A 6-digit code goes to **your login email** and works
+  for 10 minutes (at most 3 codes in 30 minutes). Type it with a new password.
+  The app sends it through the Gmail saved under **Email & imports** (section 4). On a new laptop without
+  it, you can type your Gmail **app password** once to send the code; it is not saved.
+- **Use my recovery code:** type the code you wrote down and a new password. You get a new recovery code.
+- **Lost the recovery code too, and no email arrives?** Close the app, delete the file `app_lock.json` in
+  `%APPDATA%\Stocks`, and open the app again. It opens with all your data and asks you to create a new login.
+
+The login keeps others out of the app window, but it doesn't encrypt your files. Your Windows login
+protects those, so use a Windows password and turn on **Device encryption** (Windows Settings → Privacy &
+security).
+
+**Updating from a version with a PIN:** the app asks for your PIN once more, then for your new login.
+All your data stays.
 
 ## 4. Your contract notes by email (optional)
 
@@ -76,8 +103,9 @@ Amazon Web Services (AWS) account; it costs a few rupees a month.
    folder `stocks`, then click **Connect**.
 
 From then on, the app backs up whenever your data changes, and every day at 9 PM even when it's closed.
-The backup holds your portfolio, sales, SIPs, settings, saved research and the broker files you uploaded.
-It doesn't hold your keys, passwords, PAN or PIN.
+The backup holds your portfolio, sales, SIPs, settings, saved research, the broker files you uploaded and
+your login (your email and mobile, and a scrambled check of your password: never the password itself).
+It doesn't hold your keys, your mailbox app password or your PAN.
 
 - **To change the key:** create a new access key in IAM, then go to **Backup & restore → Change bucket or
   key → Use a new access key**. Then deactivate the old key in IAM.
@@ -106,8 +134,11 @@ Your data stays.
 
 1. Install the app (step 1).
 2. In AWS, create a **new access key** for your backup user (step 5.3).
-3. Go to **Backup & restore**, connect with that key, pick the newest backup, and click **Yes, restore**.
-4. Enter your mailbox app password, PAN, research engine key and PIN again; they are never backed up.
+3. On **Create your login**, click **Restore my data from my cloud backup first**. Connect with that key,
+   pick the newest backup, and click **Yes, restore**.
+4. **Sign in with the same email or mobile number and password** as before: your login came back with
+   the backup. Forgot the password? Use your recovery code, or have a code emailed (section 3).
+5. Enter your mailbox app password, PAN and research engine key again; they are never backed up.
 
 **If the laptop was lost or stolen, also on the same day:**
 
