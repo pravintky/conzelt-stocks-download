@@ -140,6 +140,9 @@ Your data stays.
    the backup. Forgot the password? Use your recovery code, or have a code emailed (section 3).
 5. Enter your mailbox app password, PAN and research engine key again; they are never backed up.
 
+Always restore into the newest version of the app (step 1 downloads it). An older version can open newer data
+but doesn't know what was added since: for example, it treats a daily or weekly SIP as a monthly one.
+
 **If the laptop was lost or stolen, also on the same day:**
 
 - deactivate the old AWS access key (IAM → your backup user → Security credentials);
