@@ -141,7 +141,8 @@ Your data stays.
 5. Enter your mailbox app password, PAN and research engine key again; they are never backed up.
 
 Always restore into the newest version of the app (step 1 downloads it). An older version can open newer data
-but doesn't know what was added since: for example, it treats a daily or weekly SIP as a monthly one.
+but doesn't know what was added since: for example, it treats a daily or weekly SIP as a monthly one and
+doesn't show share or ETF SIPs.
 
 **If the laptop was lost or stolen, also on the same day:**
 
