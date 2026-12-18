@@ -71,6 +71,11 @@ security).
 **Updating from a version with a PIN:** the app asks for your PIN once more, then for your new login.
 All your data stays.
 
+**🌙 Night vision** in the sidebar sets the look: **Day** (white), **Night** (dark grey, easier on the eyes at
+night) or **Auto** (Night from 7 pm to 7 am by the laptop's clock). The window reloads once in the new
+look; you stay signed in. On Auto, the change waits until you've left the app alone for 10 minutes, so
+nothing you're typing or running is interrupted. The app opens in your chosen look next time too.
+
 ## 4. Your contract notes by email (optional)
 
 Under **Settings → Email & imports**, save **your own** mailbox. For Gmail, use an **app password**:
