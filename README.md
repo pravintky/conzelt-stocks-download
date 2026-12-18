@@ -158,3 +158,13 @@ doesn't show share or ETF SIPs.
 ---
 
 *Designed & developed by R. Pravin · Property of CONZELT GROUP · © 2026 · All rights reserved*
+
+## 9. A good place to start
+
+Open **Shares → Graham long-term**. It checks every company the app has read against the rules of Benjamin Graham's book
+*The Intelligent Investor*: is the company sound, and is the price fair? The same page grades the shares you own, compares
+shares with safe money, and shows how many years of monthly saving reach ₹1 crore. Its last tab, **The method**, explains the
+rules and has a free 4-page guide (PDF) that you can send to anyone: it names no shares.
+
+On a new laptop the list is empty until the app has read some companies. Open a few shares on **Stock detail**, or press
+**Update data → Update Nifty 500** on **Screener** (free; 30–60 minutes, and you can keep using the app).
