@@ -155,10 +155,6 @@ doesn't show share or ETF SIPs.
 - delete the Gmail app password the app used;
 - replace the research engine key.
 
----
-
-*Designed & developed by R. Pravin · Property of CONZELT GROUP · © 2026 · All rights reserved*
-
 ## 9. A good place to start
 
 Open **Shares → Graham long-term**. It checks every company the app has read against the rules of Benjamin Graham's book
@@ -168,3 +164,11 @@ rules and has a free 4-page guide (PDF) that you can send to anyone: it names no
 
 On a new laptop the list is empty until the app has read some companies. Open a few shares on **Stock detail**, or press
 **Update data → Update Nifty 500** on **Screener** (free; 30–60 minutes, and you can keep using the app).
+
+**A word you don't know?** Open **Dictionary** in the top menu and type it: PE, ROCE, NAV, stop loss, bonus. It explains
+more than 370 words about shares, ratios, valuation, charts, funds, SIPs, bonds, IPOs and tax in simple English, and works
+without internet. A button opens the same word on Investopedia or in a web search.
+
+---
+
+*Designed & developed by R. Pravin · Property of CONZELT GROUP · © 2026 · All rights reserved*
